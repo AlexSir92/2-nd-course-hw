@@ -66,7 +66,7 @@
 // Задание 8
 //let str = 'abcdef';
 //str = str.split('');
-//str.revers();
+//str.reverse();
 //str = str.join('');
 //console.log(str);
 
